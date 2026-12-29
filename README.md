@@ -7,7 +7,7 @@ Hi! I'm **Fran Sopko**, an **Audio Engineer** and **Slovak Translator** focused 
 ## What I bring to AI Audio & Localization
 - **Audio Engineering:** Mixing, mastering, dialogue editing, and critical listening (DAW: Pro Tools / Logic Pro X).
 - **Voice & Quality Control:** Attention to timbre, naturalness, room consistency, noise floor, and artifacts.
-- **Multilingual Perspective:** Slovak translation and localization background—useful for dubbing, TTS evaluation, and cross-language voice workflows.
+- **Multilingual Perspective:** Slovak / Spanish translation and localization background—useful for dubbing, TTS evaluation, and cross-language voice workflows.
 
 ## Selected Work
 - **Website / Audio Portfolio:** https://www.soundpact.com/portfolio/
